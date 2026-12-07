@@ -1,0 +1,18 @@
+{
+  "selected_model": "Random Forest",
+  "total_rows": 9878,
+  "train_rows": 7895,
+  "test_rows": 1983,
+  "unique_groups": 8915,
+  "repeated_signature_extra_rows": 963,
+  "train_groups": 7132,
+  "test_groups": 1783,
+  "group_overlap": 0,
+  "baseline_median": 1270.0,
+  "baseline_mae": 564.9773071104387,
+  "baseline_rmse": 980.2032881663492,
+  "baseline_r2": -0.06585487029925319,
+  "median_absolute_error": 159.50666666666666,
+  "within_200_pct": 57.8416540595058,
+  "sklearn_version": "1.8.0"
+}

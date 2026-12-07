@@ -1,0 +1,74 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:              log_price   R-squared:                       0.635
+Model:                            OLS   Adj. R-squared:                  0.634
+Method:                 Least Squares   F-statistic:                     360.6
+Date:                Mon, 07 Dec 2026   Prob (F-statistic):               0.00
+Time:                        10:01:06   Log-Likelihood:                -1505.5
+No. Observations:                9878   AIC:                             3109.
+Df Residuals:                    9829   BIC:                             3462.
+Df Model:                          48                                         
+Covariance Type:              cluster                                         
+======================================================================================================================
+                                                         coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------------------------------------
+Intercept                                              4.3732      0.152     28.724      0.000       4.075       4.672
+C(state_group, Treatment(reference="TX"))[T.AK]       -0.0263      0.054     -0.490      0.624      -0.132       0.079
+C(state_group, Treatment(reference="TX"))[T.AL]       -0.1675      0.074     -2.264      0.024      -0.313      -0.022
+C(state_group, Treatment(reference="TX"))[T.AR]       -0.3468      0.054     -6.480      0.000      -0.452      -0.242
+C(state_group, Treatment(reference="TX"))[T.AZ]       -0.0513      0.068     -0.754      0.451      -0.185       0.082
+C(state_group, Treatment(reference="TX"))[T.CA]        0.7357      0.080      9.145      0.000       0.578       0.894
+C(state_group, Treatment(reference="TX"))[T.CO]        0.1493      0.074      2.026      0.043       0.005       0.294
+C(state_group, Treatment(reference="TX"))[T.CT]        0.1078      0.071      1.511      0.131      -0.032       0.248
+C(state_group, Treatment(reference="TX"))[T.DC]        0.7161      0.050     14.433      0.000       0.619       0.813
+C(state_group, Treatment(reference="TX"))[T.FL]        0.1121      0.057      1.959      0.050      -0.000       0.224
+C(state_group, Treatment(reference="TX"))[T.GA]       -0.0531      0.063     -0.848      0.397      -0.176       0.070
+C(state_group, Treatment(reference="TX"))[T.IA]       -0.2730      0.052     -5.260      0.000      -0.375      -0.171
+C(state_group, Treatment(reference="TX"))[T.IL]        0.1729      0.123      1.403      0.161      -0.069       0.414
+C(state_group, Treatment(reference="TX"))[T.IN]       -0.1815      0.071     -2.561      0.011      -0.320      -0.043
+C(state_group, Treatment(reference="TX"))[T.KS]       -0.2754      0.056     -4.935      0.000      -0.385      -0.166
+C(state_group, Treatment(reference="TX"))[T.KY]       -0.2909      0.078     -3.725      0.000      -0.444      -0.138
+C(state_group, Treatment(reference="TX"))[T.LA]       -0.2617      0.068     -3.832      0.000      -0.396      -0.128
+C(state_group, Treatment(reference="TX"))[T.MA]        0.6328      0.084      7.540      0.000       0.468       0.797
+C(state_group, Treatment(reference="TX"))[T.MD]        0.2389      0.052      4.589      0.000       0.137       0.341
+C(state_group, Treatment(reference="TX"))[T.MI]       -0.0670      0.094     -0.712      0.477      -0.252       0.118
+C(state_group, Treatment(reference="TX"))[T.MN]        0.1534      0.070      2.184      0.029       0.016       0.291
+C(state_group, Treatment(reference="TX"))[T.MO]       -0.2115      0.067     -3.151      0.002      -0.343      -0.080
+C(state_group, Treatment(reference="TX"))[T.NC]       -0.1388      0.052     -2.680      0.007      -0.240      -0.037
+C(state_group, Treatment(reference="TX"))[T.ND]       -0.3604      0.072     -5.003      0.000      -0.502      -0.219
+C(state_group, Treatment(reference="TX"))[T.NE]       -0.2254      0.053     -4.280      0.000      -0.329      -0.122
+C(state_group, Treatment(reference="TX"))[T.NH]        0.2032      0.053      3.799      0.000       0.098       0.308
+C(state_group, Treatment(reference="TX"))[T.NJ]        0.4436      0.075      5.940      0.000       0.297       0.590
+C(state_group, Treatment(reference="TX"))[T.NV]       -0.0658      0.058     -1.128      0.260      -0.180       0.049
+C(state_group, Treatment(reference="TX"))[T.NY]        0.2776      0.107      2.592      0.010       0.068       0.488
+C(state_group, Treatment(reference="TX"))[T.OH]       -0.1782      0.075     -2.377      0.018      -0.325      -0.031
+C(state_group, Treatment(reference="TX"))[T.OK]       -0.2400      0.059     -4.055      0.000      -0.356      -0.124
+C(state_group, Treatment(reference="TX"))[T.OR]        0.2328      0.072      3.235      0.001       0.092       0.374
+C(state_group, Treatment(reference="TX"))[T.Other]     0.0966      0.082      1.184      0.236      -0.063       0.257
+C(state_group, Treatment(reference="TX"))[T.PA]        0.0344      0.083      0.417      0.677      -0.128       0.196
+C(state_group, Treatment(reference="TX"))[T.SC]       -0.1716      0.074     -2.327      0.020      -0.316      -0.027
+C(state_group, Treatment(reference="TX"))[T.SD]       -0.3213      0.052     -6.139      0.000      -0.424      -0.219
+C(state_group, Treatment(reference="TX"))[T.TN]        0.0096      0.128      0.075      0.940      -0.241       0.260
+C(state_group, Treatment(reference="TX"))[T.UT]       -0.0253      0.065     -0.391      0.696      -0.152       0.101
+C(state_group, Treatment(reference="TX"))[T.VA]        0.1391      0.087      1.591      0.112      -0.032       0.311
+C(state_group, Treatment(reference="TX"))[T.WA]        0.3578      0.065      5.485      0.000       0.230       0.486
+C(state_group, Treatment(reference="TX"))[T.WI]        0.0273      0.086      0.316      0.752      -0.142       0.196
+log_area                                               0.3715      0.021     17.434      0.000       0.330       0.413
+bedrooms                                               0.0163      0.011      1.536      0.125      -0.005       0.037
+bathrooms                                              0.1278      0.012     10.701      0.000       0.104       0.151
+amenities_known                                       -0.0537      0.027     -2.003      0.045      -0.106      -0.001
+pool_listed                                            0.0070      0.018      0.394      0.694      -0.028       0.042
+gym_listed                                             0.0389      0.013      2.983      0.003       0.013       0.064
+parking_listed                                         0.0448      0.015      2.953      0.003       0.015       0.075
+washer_dryer_listed                                   -0.0302      0.014     -2.106      0.035      -0.058      -0.002
+==============================================================================
+Omnibus:                      511.653   Durbin-Watson:                   1.518
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             1391.408
+Skew:                           0.269   Prob(JB):                    7.24e-303
+Kurtosis:                       4.758   Cond. No.                         162.
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (cluster)
+
+Formula: log_price ~ log_area + bedrooms + bathrooms + amenities_known + pool_listed + gym_listed + parking_listed + washer_dryer_listed + C(state_group, Treatment(reference="TX"))

@@ -1,0 +1,7 @@
+step,records,removed
+Original dataset,10000,0
+Remove exact duplicates,10000,0
+Keep apartment listings,9996,4
+Keep monthly USD listings,9994,2
+Drop missing essential values,9879,115
+Validate numeric values,9879,0

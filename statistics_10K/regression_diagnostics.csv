@@ -1,0 +1,14 @@
+,value
+n,9878.0
+state_test_n,9777.0
+state_groups_tested,40.0
+state_categories_regression,41.0
+city_state_clusters,1766.0
+r_squared_log,0.6354558213669383
+adj_r_squared_log,0.6336755669591261
+r_squared_raw,0.5731800659299471
+raw_residual_skew,5.415010543977334
+log_residual_skew,0.26860606281572086
+raw_bp_p,6.205484658701641e-151
+log_bp_p,1.028484645688119e-93
+area_10pct_rent_change,3.6038403635014262

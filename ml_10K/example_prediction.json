@@ -1,0 +1,17 @@
+{
+  "square_feet": 786,
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "latitude": 43.0531,
+  "longitude": -87.9659,
+  "cityname": "Milwaukee",
+  "state": "WI",
+  "pets_allowed": "Cats,Dogs",
+  "amenities_known": 0,
+  "pool_listed": 0,
+  "gym_listed": 0,
+  "parking_listed": 0,
+  "washer_dryer_listed": 0,
+  "actual_price": 1500.0,
+  "predicted_price": 1292.4
+}

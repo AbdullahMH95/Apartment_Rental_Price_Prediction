@@ -1,0 +1,49 @@
+term,VIF
+"C(state_group, Treatment(reference=""TX""))[T.AK]",1.0340970655197192
+"C(state_group, Treatment(reference=""TX""))[T.AL]",1.0388355314429336
+"C(state_group, Treatment(reference=""TX""))[T.AR]",1.0329306188235972
+"C(state_group, Treatment(reference=""TX""))[T.AZ]",1.06272462413324
+"C(state_group, Treatment(reference=""TX""))[T.CA]",1.4469204981338013
+"C(state_group, Treatment(reference=""TX""))[T.CO]",1.1504207487931555
+"C(state_group, Treatment(reference=""TX""))[T.CT]",1.0572292086809467
+"C(state_group, Treatment(reference=""TX""))[T.DC]",1.0448402589840253
+"C(state_group, Treatment(reference=""TX""))[T.FL]",1.166516073690197
+"C(state_group, Treatment(reference=""TX""))[T.GA]",1.2010741749890108
+"C(state_group, Treatment(reference=""TX""))[T.IA]",1.0995406285038805
+"C(state_group, Treatment(reference=""TX""))[T.IL]",1.1617924445108818
+"C(state_group, Treatment(reference=""TX""))[T.IN]",1.1414127335252955
+"C(state_group, Treatment(reference=""TX""))[T.KS]",1.0447015900938117
+"C(state_group, Treatment(reference=""TX""))[T.KY]",1.019951490633802
+"C(state_group, Treatment(reference=""TX""))[T.LA]",1.0369009321902798
+"C(state_group, Treatment(reference=""TX""))[T.MA]",1.0898787847076385
+"C(state_group, Treatment(reference=""TX""))[T.MD]",1.2180535379829343
+"C(state_group, Treatment(reference=""TX""))[T.MI]",1.0950315284876122
+"C(state_group, Treatment(reference=""TX""))[T.MN]",1.1211777211895022
+"C(state_group, Treatment(reference=""TX""))[T.MO]",1.1291546475087888
+"C(state_group, Treatment(reference=""TX""))[T.NC]",1.2383791719262023
+"C(state_group, Treatment(reference=""TX""))[T.ND]",1.079154164518419
+"C(state_group, Treatment(reference=""TX""))[T.NE]",1.0596794384134176
+"C(state_group, Treatment(reference=""TX""))[T.NH]",1.0415211554863095
+"C(state_group, Treatment(reference=""TX""))[T.NJ]",1.2006162930860929
+"C(state_group, Treatment(reference=""TX""))[T.NV]",1.0691697611786386
+"C(state_group, Treatment(reference=""TX""))[T.NY]",1.0385372203660637
+"C(state_group, Treatment(reference=""TX""))[T.OH]",1.174424413113114
+"C(state_group, Treatment(reference=""TX""))[T.OK]",1.0993321391382125
+"C(state_group, Treatment(reference=""TX""))[T.OR]",1.1180091886495693
+"C(state_group, Treatment(reference=""TX""))[T.Other]",1.0587032374958583
+"C(state_group, Treatment(reference=""TX""))[T.PA]",1.094097361905529
+"C(state_group, Treatment(reference=""TX""))[T.SC]",1.056072038944432
+"C(state_group, Treatment(reference=""TX""))[T.SD]",1.0385197586730712
+"C(state_group, Treatment(reference=""TX""))[T.TN]",1.0471527034959323
+"C(state_group, Treatment(reference=""TX""))[T.UT]",1.0490297352281275
+"C(state_group, Treatment(reference=""TX""))[T.VA]",1.097709724078617
+"C(state_group, Treatment(reference=""TX""))[T.WA]",1.2461948203757958
+"C(state_group, Treatment(reference=""TX""))[T.WI]",1.2242050853464164
+log_area,2.8004567652568237
+bedrooms,2.5323185441858085
+bathrooms,2.739698721011864
+amenities_known,2.067920787169298
+pool_listed,1.6318575175414682
+gym_listed,1.5652346365564347
+parking_listed,1.6220121001520562
+washer_dryer_listed,1.336234445431163
