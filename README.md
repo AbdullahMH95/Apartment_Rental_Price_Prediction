@@ -1,6 +1,6 @@
 # Predicting asking rent for apartments 
 
-Project for IS 6114 Data Analytics, first semester 2026/27. Based on the "Apartment for Rental Price Prediction" 
+Project for IS 6114 Data Analytics, first semester 2026/27. Based on the "Apartment for Rental Price Prediction".
 Classified 10K data available from UCI.
 
 ## Description 
