@@ -1,4 +1,3 @@
-"""Run: python 05_machine_learning_10K.py [apartments_analysis_10K.csv]."""
 from pathlib import Path
 import sys,json
 import numpy as np
@@ -26,7 +25,6 @@ cat=['cityname','state','pets_allowed']
 bincols=['amenities_known','pool_listed','gym_listed','parking_listed','washer_dryer_listed']
 cols=num+cat+bincols
 X=d[cols].copy(); y=d.price
-# Keep possible repeat listings together using a signature independent of the target.
 sig=['cityname','state','latitude','longitude','square_feet','bedrooms','bathrooms']
 groups=d.groupby(sig,sort=False).ngroup().to_numpy()
 tr,te=next(GroupShuffleSplit(n_splits=1,test_size=.2,random_state=42).split(X,y,groups))
@@ -46,7 +44,6 @@ for name,model,grid in models:
     res.append({'model':name,'best_parameters':json.dumps(search.best_params_),'cv_mae':-c['mean_test_MAE'][ix],'cv_mae_sd':c['std_test_MAE'][ix],'cv_rmse':-c['mean_test_RMSE'][ix],'cv_r2':c['mean_test_R2'][ix]})
     print(name,res[-1],flush=True)
     pd.DataFrame(cvrows).to_csv(out/'cross_validation_results.csv',index=False)
-# Choose on CV, not test. Evaluate all models once on the same holdout.
 selected=min(res,key=lambda z:z['cv_mae'])['model']
 for r in res:
     model=fits[r['model']];pred=model.predict(X.iloc[te]);r.update(test_mae=mean_absolute_error(y.iloc[te],pred),test_rmse=root_mean_squared_error(y.iloc[te],pred),test_r2=r2_score(y.iloc[te],pred),train_mae=mean_absolute_error(y.iloc[tr],model.predict(X.iloc[tr])))
