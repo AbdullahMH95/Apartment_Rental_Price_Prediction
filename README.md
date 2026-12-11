@@ -40,14 +40,6 @@ git remote add origin https://github.com/OWNER/REPO.git
 git push -u origin main 
 ``` 
 
-where OWNER and REPO are replaced appropriately. It is advisable to check all files to be uploaded, and to check subsequently that the website is public. None has been set up for these files.
-
-## Data reference 
-"Apartment for Rent Classified" [Dataset]. 2019. UC Irvine Machine Learning Repository. https://doi.org/10.24432/C5X623. Licensed under CC BY 4.0. 
-
-## To update title page of report 
-Insert surnames, first names and student numbers of the 3 authors and GitHub link in cover_details.json. Then, from top level of project: 
-
 ```bash 
 python generate_report.py 
 ``` 
