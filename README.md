@@ -1,9 +1,11 @@
 # Predicting asking rent for apartments 
 
-Project for IS 6114 Data Analytics, first semester 2026/27. Based on the "Apartment for Rent Classified 10K" data available from UCI.
+Project for IS 6114 Data Analytics, first semester 2026/27. Based on the "Apartment for Rental Price Prediction" 
+Classified 10K data available from UCI.
 
 ## Description 
-Build models of the asking monthly rental price for apartments in the USA. Examine relationships of price with other factors such as area, location, number of rooms. 9,878 observations remained after data wrangling. On the hold-out test sample, Random Forest achieved a MAE of $267.90, RMSE $464.41, R-squared 0.7607. This should not be taken as indicative of current rents.
+Build models of the asking monthly rental price for apartments in the USA. 
+Examine relationships of price with other factors such as area, location, number of rooms. 9,878 observations remained after data wrangling. On the hold out test sample, Random Forest achieved a MAE of $267.90, RMSE $464.41, R-squared 0.7607. This should not be taken as indicative of current rents.
 
 ## To run 
 Requires Python 3.13.5. All commands to be run at top level of the project.
